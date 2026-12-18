@@ -1,160 +1,200 @@
+<!-- ============================================================
+     OPERATOR PROFILE // CZAR 9-0
+     Drop this file into a public repo named exactly: Czar-90
+     (github.com/Czar-90/Czar-90/README.md)
+     ============================================================ -->
+
 <div align="center">
-  
-  <h1>A N V E S H &nbsp; A N A N D &nbsp; P O L</h1>
 
-  <p><h3>Full Stack Engineer | Competitive Programmer</h3></p>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b0f0a,50:1f2d1a,100:ff6a00&height=240&section=header&text=CZAR%209-0&fontSize=72&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=//%20CLASSIFIED%20OPERATOR%20FILE%20//&descSize=18&descAlignY=66&descColor=ff6a00" width="100%" alt="Czar 9-0 header"/>
 
-  <p>
-    <a href="https://linkedin.com/in/xploitghost"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/Xploit-Ghost"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=22&duration=3200&pause=900&color=FF6A00&background=00000000&center=true&vCenter=true&width=720&height=50&lines=%3E+CALLSIGN%3A+CZAR+9-0;%3E+CLASS%3A+COMPETITIVE+PROGRAMMER+%7C+DEVELOPER;%3E+BASE%3A+NIRMA+UNIVERSITY%2C+AHMEDABAD;%3E+STATUS%3A+ACTIVE.+LOCKED+IN.+LOADED." alt="Typing animation"/>
 
-  <p>
-    <img src="https://img.shields.io/badge/Open_To_Work-Internship_|_Full--Time-success?style=for-the-badge" alt="Open to Work" />
-  </p>
+<br/>
+
+![Status](https://img.shields.io/badge/STATUS-ACTIVE%20DUTY-2ea043?style=for-the-badge&labelColor=0b0f0a)
+![Rank](https://img.shields.io/badge/CLASS-OPERATOR-ff6a00?style=for-the-badge&labelColor=0b0f0a)
+![Squad](https://img.shields.io/badge/B.TECH-CSE%20'29-4b5d3a?style=for-the-badge&labelColor=0b0f0a)
 
 </div>
 
 ---
 
-### About Me
+<div align="center">
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   "Never bury your enemies alive..."                         │
+│                                                              │
+│                              — Vladimir Makarov              │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+<sub>*Bugs are the enemy. Debug them properly, or they come back.*</sub>
+
+</div>
+
+---
+
+##  OPERATOR DOSSIER
+
+```yaml
+callsign   : Czar 9-0
+real_name  : Anvesh Anand Pol
+unit       : Institute of Technology, Nirma University
+division   : B.Tech Computer Science & Engineering (2025 – 2029)
+theater    : Ahmedabad, Gujarat, India
+specialty  : Competitive Programming · Systems · Open Source
+```
+
+2nd-year CSE student who treats code like a battlefield: sharpen the fundamentals, grind the problem sets, ship the builds. I solve algorithmic problems for sport and build projects for real.
+
+---
+
+##  LOADOUT
+
+<div align="center">
+
+**PRIMARY WEAPONS**
+
+<img src="https://skillicons.dev/icons?i=cpp,c,py&theme=dark" alt="Primary languages"/>
+
+**SECONDARY**
+
+<img src="https://skillicons.dev/icons?i=js,html,css,rust&theme=dark" alt="Secondary languages"/>
+
+**TACTICAL EQUIPMENT**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arch&theme=dark" alt="Tools"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" width="48" height="48" alt="Fedora"/>
+</div>
+
+| SLOT | ITEM | NOTES |
+|:--|:--|:--|
+|  Primary | **C++ / C / Python** | Main weapons for DSA, contests and projects |
+|  Secondary | **JavaScript · HTML · CSS** | Web basics, UI and quick prototypes |
+|  Gear | **VS Code · GitHub Desktop · Git** | Daily development kit |
+|  Base OS | **Fedora · Arch (Hyprland) · Windows** | Linux-first operator |
+
+---
+
+##  ACTIVE TRAINING GROUNDS
+
+Daily drills across the major proving grounds:
+
+<div align="center">
+
+![Codeforces](https://img.shields.io/badge/Codeforces-Contests%20%26%20Ratings-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0b0f0a)
+![CodeChef](https://img.shields.io/badge/CodeChef-Long%20Challenges-5b4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0b0f0a)
+![LeetCode](https://img.shields.io/badge/LeetCode-Daily%20Grind-ffa116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0b0f0a)
+![CSES](https://img.shields.io/badge/CSES-Problem%20Set-2ea043?style=for-the-badge&labelColor=0b0f0a)
+
+</div>
+
+Weapons of choice: graphs, DSU, monotonic stack, shortest paths and a lot of debugging until it turns green.
+
+---
+
+##  MISSION LOG // ACHIEVEMENTS
+
+<div align="center">
+
+| 🎖️ | OPERATION | DEBRIEF |
+|:-:|:--|:--|
+| 🇮🇳 | **Smart India Hackathon 2026** | Built **MatriX** for the SIH 2026 screening round |
+| ⚔️ | **HackOut'26** | Competed as a hackathon operator |
+| 🅰️ | **Adobe University Hackathon 2026** | Entered the arena with a team build |
+| 🌍 | **GirlScript Summer of Code 2026** | Open-source contributor during the program |
+| 🛰️ | **Open Source Deployments** | Contributed to **VulnRadar**, **LegalEase** and **RepoReaper** |
+
+</div>
+
+---
+
+##  FEATURED OPERATIONS
+
+<div align="center">
 
 <table>
-  <tr>
-    <td width="60%">
-      <p>Hey! I'm <strong>Anvesh Anand Pol</strong> — a passionate <strong>Software Engineering Undergrad</strong> at Nirma University, India.</p>
-      <p>I specialize in building <strong>scalable full-stack applications</strong> and mastering <strong>algorithmic optimization</strong>.</p>
-      <p><strong>Currently focused on:</strong> Production-level architectures and conquering the CP31 sheets.</p>
-      <p><strong>Operating Environment:</strong> Fedora Workstation Pro.</p>
-      <p><strong>Looking to collaborate on:</strong> Cloud-native architectures, open-source tooling, and algorithmic challenges.</p>
-      <p><strong>Reach me:</strong> <a href="mailto:YOUR_EMAIL@gmail.com">Email Me</a></p>
-    </td>
-    <td width="40%">
-<pre><code>>_ INIT_WORKSPACE...
->_ MOUNT ARCH+HYPRLAND
->_ COMPILE DATA_STRUCTURES
->_ EXECUTE CP_TRACKER
->_ SYSTEM ONLINE...
->_ AWAITING DIRECTIVES...</code></pre>
-    </td>
-  </tr>
+<tr>
+<td width="33%" align="center">
+
+###  MatriX
+`SIH 2026 · Screening`
+
+Built for Smart India Hackathon 2026.
+
+</td>
+<td width="33%" align="center">
+
+###  GlobeTrotter
+`Hackathon Build`
+
+A travel-focused project built under hackathon pressure.
+
+</td>
+<td width="33%" align="center">
+
+###  Carbonix
+`Hackathon Build`
+
+A project built during the hackathon circuit.
+
+</td>
+</tr>
 </table>
 
+</div>
+
+> 🔧 **Academic builds too:** network reliability using DSU and bridge-finding in C++, a pathfinding visualizer (BFS, DFS, Dijkstra, A\*), and an ATM system designed in Logisim.
+
 ---
 
-### Tech Arsenal
+##  INTEL // GITHUB STATS
+
+<div align="center">
+ 
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Czar-90&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0b0f0a&title_color=ff6a00&icon_color=ff6a00&text_color=c9d1d9" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Czar-90&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0b0f0a&title_color=ff6a00&text_color=c9d1d9" alt="Top languages"/>
+ 
+<br/>
+ 
+<img src="https://streak-stats.demolab.com?user=Czar-90&theme=dark&hide_border=true&background=0b0f0a&ring=ff6a00&fire=ff6a00&currStreakLabel=ff6a00" alt="GitHub streak"/>
+ 
+<br/>
+ 
+<img src="https://img.shields.io/badge/🏅_SIH_2026-Screening-ff6a00?style=for-the-badge&labelColor=0b0f0a" alt="SIH 2026"/>
+<img src="https://img.shields.io/badge/⚔️_HackOut%2726-Competitor-2ea043?style=for-the-badge&labelColor=0b0f0a" alt="HackOut 26"/>
+<img src="https://img.shields.io/badge/🅰️_Adobe_Hackathon-2026-ff6a00?style=for-the-badge&labelColor=0b0f0a" alt="Adobe Hackathon"/>
+<img src="https://img.shields.io/badge/🌍_GSSoC-2026-2ea043?style=for-the-badge&labelColor=0b0f0a" alt="GSSoC 2026"/>
+ 
+</div>
+
+---
+
+##  CONTRIBUTION RADAR
 
 <div align="center">
 
-  <h4>Core & Frontend</h4>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,react,vite" alt="Frontend" /></a>
+<img src="https://ghchart.rshah.org/ff6a00/Czar-90" width="95%" alt="Contribution graph"/>
 
-  <h4>Backend & Systems</h4>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,python" alt="Backend" /></a>
-
-  <h4>Tools, Cloud & Deployment</h4>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux,bash,git,docker,vercel" alt="Tools" /></a>
 
 </div>
 
 ---
 
-### Active Operations [ Projects ]
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Efficient-CP-Tracker</h3>
-      <div align="center">
-        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,vite,vercel" height="30" alt="Tech Stack" /></a>
-      </div>
-      <p align="center">Live web-based reconnaissance tool deployed to monitor, analyze, and track competitive programming metrics across platforms.</p>
-      <div align="center">
-        <a href="https://cptracker-pro.vercel.app/"><img src="https://img.shields.io/badge/Live_Deployment-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Deployment" /></a>
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">Emotion-Aware Encryption</h3>
-      <div align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-      </div>
-      <p align="center">Advanced cryptographic software fusing Vigenère cipher logic with emotion detection models, engineered under strict deadlines for UnsaidTalks.</p>
-      <div align="center">
-        <a href="#"><img src="https://img.shields.io/badge/View_Code-24292e?style=for-the-badge&logo=github&logoColor=white" alt="View Code" /></a>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Student Ranking System</h3>
-      <div align="center">
-        <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-        <img src="https://img.shields.io/badge/Terminal-4EAA25?style=for-the-badge&logo=gnometerminal&logoColor=white" />
-      </div>
-      <p align="center">High-efficiency terminal processor utilizing complex C structures and dynamic file handling for secure score analysis and processing.</p>
-      <div align="center">
-        <a href="#"><img src="https://img.shields.io/badge/View_Code-24292e?style=for-the-badge&logo=github&logoColor=white" alt="View Code" /></a>
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">Algorithmic Warfare</h3>
-      <div align="center">
-         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cpp,python" height="30" alt="Tech Stack" /></a>
-      </div>
-      <p align="center">Operating as <strong>XploitGhost</strong>. Current regimen: Systematic takedown of CP31 sheets, advanced DSA combat, and mathematical problem-solving.</p>
-      <div align="center">
-        <a href="https://codeforces.com/profile/XploitGhost"><img src="https://img.shields.io/badge/Codeforces_Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="View Profile" /></a>
-      </div>
-    </td>
-  </tr>
-</table>
-
----
-
-### GitHub Statistics
+##  COMMS
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Xploit-Ghost&show_icons=true&theme=tokyonight&hide_border=true&title_color=00E5FF" height="195" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xploit-Ghost&layout=compact&theme=tokyonight&hide_border=true&title_color=00E5FF" height="195" alt="Top Languages" />
-</div>
-<br>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Xploit-Ghost&theme=tokyonight&hide_border=true&ring=00E5FF&fire=00E5FF" alt="GitHub Streak" />
-</div>
 
-<br>
+[![GitHub](https://img.shields.io/badge/GitHub-Czar%209--0-0b0f0a?style=for-the-badge&logo=github&logoColor=ff6a00)](https://github.com/Czar-90)
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Xploit-Ghost&bg_color=1a1b27&color=7aa2f7&line=00E5FF&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" width="850" />
-</div>
+<br/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=4000&pause=1000&color=2EA043&background=00000000&center=true&vCenter=true&width=600&height=40&lines=%3E+Open+to+collabs%2C+hackathon+teams+and+open+source.;%3E+Stay+frosty.+Ship+clean.+No+man+left+behind." alt="Footer typing"/>
 
-### Skill Proficiency
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6a00,50:1f2d1a,100:0b0f0a&height=120&section=footer&animation=twinkling" width="100%" alt="Footer"/>
 
-| Skill | Progress | Level |
-| :--- | :---: | :---: |
-| **C / C++** | `█████░░░░░` | **55% — Intermediate** |
-| **Linux / Fedora OS** | `█████░░░░░` | **50% — Intermediate** |
-| **Python** | `████░░░░░░` | **40% — Foundational** |
-| **React & Frontend** | `████░░░░░░` | **40% — Foundational** |
-| **Data Structures (DSA)** | `███░░░░░░░` | **35% — Novice** |
-
----
-
-### Directives & Intelligence
-
-<div align="center">
-  
-  <p><i>"I never joke about my work, 007."</i></p>
-  <p><i>"Choices have consequences."</i> — <strong>Ghost</strong></p>
-  <p><i>"The shadows are where I operate."</i></p>
-
-</div>
-
----
-
-<div align="center">
-  <h2>Connection Terminated.</h2>
 </div>
