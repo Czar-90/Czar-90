@@ -63,12 +63,16 @@ specialty  : Competitive Programming · Systems · Open Source
 
 **SECONDARY**
 
-<img src="https://skillicons.dev/icons?i=js,html,css,rust&theme=dark" alt="Secondary languages"/>
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,rust&theme=dark" alt="Secondary languages"/>
+
+<br>
 
 **TACTICAL EQUIPMENT**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arch&theme=dark" alt="Tools"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" width="48" height="48" alt="Fedora"/>
+<br><br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arch,vscodium,vim,windows,bash,docker,figma,kubernetes,obsidian,pytorch,react&theme=dark" alt="Tools"/>
+<br><br>
 </div>
 
 | SLOT | ITEM | NOTES |
